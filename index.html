@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bins of Bricks | Retired Set Value Scanner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav><strong>Bins of Bricks</strong><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a><a href="docs/CEO_REVIEW.md">CEO Review</a></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">AI rebuild intelligence for AFOL collectors</p>
+        <h1>Turn a loose Lego pile into a ranked retired-set rebuild catalog.</h1>
+        <p class="lede">Photograph a bulk lot, identify the valuable retired sets hiding inside, estimate missing-piece costs, and unlock adapted build packets only when confidence is high.</p>
+        <div class="actions"><a class="button" href="#dashboard">View sample dashboard</a><a class="ghost" href="research/notes.md">Read research notes</a></div>
+      </div>
+      <div class="mock-bin" aria-label="visual mockup of brick scan">
+        <div class="bin-top"><span>Upload batch #B-042</span><strong>87% match</strong></div>
+        <div class="bricks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="scan-line"></div>
+        <p>Candidate found: retired modular set • 126 missing pieces • estimated net upside $312</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <article><span>Opportunity</span><strong>9/10</strong><small>Exceptional</small></article>
+      <article><span>Problem</span><strong>8/10</strong><small>High pain</small></article>
+      <article><span>Feasibility</span><strong>9/10</strong><small>Very easy MVP</small></article>
+      <article><span>GTM</span><strong>9/10</strong><small>Community-native</small></article>
+    </section>
+
+    <section id="dashboard" class="panel">
+      <div class="section-head"><p class="eyebrow">Sample collector report</p><h2>Bulk lot scan dashboard</h2></div>
+      <div class="dashboard">
+        <aside>
+          <h3>Customer</h3>
+          <p><strong>Maya R.</strong><br>32 lb marketplace lot<br>Target themes: modular, UCS</p>
+          <h3>Upload quality</h3>
+          <div class="quality"><span style="width:82%"></span></div>
+          <p class="muted">82% usable images • 14 photos • human QA required for 2 candidates</p>
+        </aside>
+        <div class="cards" id="matchCards"></div>
+      </div>
+    </section>
+
+    <section class="workflow">
+      <div><b>1</b><h3>Guided photo upload</h3><p>Prompt the collector to spread bricks in trays, capture top-down batches, and flag themes or known pieces.</p></div>
+      <div><b>2</b><h3>Probabilistic inventory</h3><p>Detect core brick families and colors with confidence ranges instead of pretending every piece is certain.</p></div>
+      <div><b>3</b><h3>Set coverage solver</h3><p>Compare the inventory against high-value retired manifests and rank by coverage, value, and sourcing feasibility.</p></div>
+      <div><b>4</b><h3>Build packet unlock</h3><p>Above 85% coverage, deliver missing-piece carts, substitutions, and adapted build instructions.</p></div>
+    </section>
+
+    <section class="two-col">
+      <article>
+        <p class="eyebrow">Offer ladder</p>
+        <h2>Monetize where the pain is sharpest</h2>
+        <ul class="price-list">
+          <li><span>Free</span><strong>Lego Brick Sorting Demo</strong><em>lead magnet and photo-quality education</em></li>
+          <li><span>$99</span><strong>Initial Brick Inventory Package</strong><em>one bin, top candidates, one rebuild recommendation</em></li>
+          <li><span>$499</span><strong>Comprehensive Set Rebuild Package</strong><em>up to three retired sets, QA, alternate instructions</em></li>
+          <li><span>$29/mo</span><strong>Collector Vault</strong><em>future library updates, price alerts, inventory history</em></li>
+        </ul>
+      </article>
+      <article class="kpi-card">
+        <p class="eyebrow">Operating KPIs</p>
+        <h2>Do not optimize the wrong thing</h2>
+        <div class="kpis">
+          <p><strong>30%+</strong><span>paid uploads with 75%+ candidate</span></p>
+          <p><strong>15%+</strong><span>uploads crossing 85% unlock threshold</span></p>
+          <p><strong>&lt;45m</strong><span>human QA time per paid report</span></p>
+          <p><strong>10%+</strong><span>customers sharing rebuild reveal</span></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">Why now</p>
+      <h2>Retired-set economics meet usable vision models.</h2>
+      <p>The public source cites a large, fast-growing aftermarket, strong collector communities, keyword demand around Lego instructions and alternate builds, and AI identification improvements. The wedge is not a generic scanner; it is financially useful rebuild intelligence for collectors sitting on loose value.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Independent public build plan. Not affiliated with or endorsed by the LEGO Group. Source idea summarized from Ideabrowser public page and email; no private tracking links included.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
